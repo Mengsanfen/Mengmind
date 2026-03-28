@@ -1,1 +1,2 @@
-从零复现minimind，并进行改进
+# Mengmind
+本项目基于minimind，进行从零入手复现并后续改进
